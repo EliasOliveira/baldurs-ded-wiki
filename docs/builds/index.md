@@ -6,3 +6,6 @@ a ordem de subida nível a nível, escolhas explicadas e a math de dano por turn
 - **[Dupla Lâmina Flamejante — Paladino/Guerreiro/Ladino](paladino-guerreiro-ladino-lamina-flamejante.md)**
   — burst melee com duas **Lâminas Flamejantes (Flame Blade)** permanentes, 6 ataques
   no turno e Punição Divina por cima.
+- **[Clérigo do Life — Orbe Radiante](clerigo-life-orbe-radiante.md)**
+  — a build de **cura e suporte** mais forte para o meio-fim de jogo: neutraliza o acerto
+  inimigo com **Orbe Radiante + Reverberação** enquanto cura e ressuscita.

@@ -52,6 +52,7 @@ nav:
   - Builds:
       - builds/index.md
       - Dupla Lâmina Flamejante (Paladino/Guerreiro/Ladino): builds/paladino-guerreiro-ladino-lamina-flamejante.md
+      - Clérigo do Life — Orbe Radiante (cura/suporte): builds/clerigo-life-orbe-radiante.md
   - Classes:
       - classes/index.md
       - Paladino: classes/paladino.md
@@ -92,6 +93,7 @@ nav:
       - Concentração: mecanicas/concentracao.md
       - Ações Bônus: mecanicas/acoes-bonus.md
       - Ataques por Turno: mecanicas/ataques-por-turno.md
+      - Orbe Radiante e Reverberação: mecanicas/orbe-radiante-reverberacao.md
   - Atos:
       - atos/index.md
       - Ato 1: atos/ato-1.md

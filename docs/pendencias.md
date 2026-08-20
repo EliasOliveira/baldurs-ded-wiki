@@ -12,14 +12,14 @@ Mapa do que ainda falta escrever/detalhar. `[x]` = pronto, `[ ]` = pendente,
 - [x] MkDocs Material + docker compose (sobe em localhost:8000)
 - [x] CLAUDE.md com regras (idioma, fontes, convenções)
 - [x] LICENSE + página de Fontes/créditos
-- [x] Deploy no Firebase Hosting (config pronta; falta rodar `firebase deploy`)
+- [x] Deploy no Firebase Hosting — no ar em https://bd3-wiki.web.app
 - [ ] CI/CD: build + deploy automático (GitHub Actions) a cada push
 - [ ] Favicon/logo e cores finais do tema
 - [ ] Busca em PT ajustada (stemming) e testes de links quebrados no CI
 
 ## Builds
 - [x] Dupla Lâmina Flamejante (Paladino/Guerreiro/Ladino) — completa
-- [ ] Outras builds (ex.: Orbe Radiante, Arqueiro, Nuker Feiticeiro, Tanque Bárbaro)
+- [~] Outras builds — feito: Clérigo do Life (Orbe Radiante). Faltam: Arqueiro, Nuker Feiticeiro, Tanque Bárbaro, Padlock (Wyll)
 - [ ] Página-modelo (template) de build para padronizar
 
 ## Classes

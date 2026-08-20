@@ -34,4 +34,4 @@ Estados que afetam criaturas em combate. Muitos vêm do 5e; o BG3 adiciona statu
 !!! tip "Combos úteis"
     **Molhado + Relâmpago** dobra dano elétrico. **Óleo/Encharcado + Fogo** incendeia.
     **Reverberação/Orbe Radiante** são a base de builds de Clérigo da Tempestade/Luz e itens de
-    trovão-radiante.
+    trovão-radiante. Detalhes em [Orbe Radiante e Reverberação](mecanicas/orbe-radiante-reverberacao.md).
