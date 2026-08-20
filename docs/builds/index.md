@@ -9,3 +9,5 @@ a ordem de subida nível a nível, escolhas explicadas e a math de dano por turn
 - **[Clérigo do Life — Orbe Radiante](clerigo-life-orbe-radiante.md)**
   — a build de **cura e suporte** mais forte para o meio-fim de jogo: neutraliza o acerto
   inimigo com **Orbe Radiante + Reverberação** enquanto cura e ressuscita.
+- **[Feiticeiro das Tempestades — Spammer de Scroll](feiticeiro-tempestades-scroll-spam.md)**
+  — Storm Sorcery + dip de Guerreiro para lançar **vários pergaminhos por turno** (pico de 5).

@@ -8,3 +8,5 @@ anotadas quando existem).
 - **[Concentração](concentracao.md)**
 - **[Ações Bônus](acoes-bonus.md)**
 - **[Ataques por Turno](ataques-por-turno.md)**
+- **[Ações extras (várias magias/turno)](acoes-extras.md)**
+- **[Orbe Radiante e Reverberação](orbe-radiante-reverberacao.md)**

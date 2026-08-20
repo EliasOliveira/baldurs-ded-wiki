@@ -53,6 +53,7 @@ nav:
       - builds/index.md
       - Dupla Lâmina Flamejante (Paladino/Guerreiro/Ladino): builds/paladino-guerreiro-ladino-lamina-flamejante.md
       - Clérigo do Life — Orbe Radiante (cura/suporte): builds/clerigo-life-orbe-radiante.md
+      - Feiticeiro das Tempestades — Spammer de Scroll: builds/feiticeiro-tempestades-scroll-spam.md
   - Classes:
       - classes/index.md
       - Paladino: classes/paladino.md
@@ -94,6 +95,7 @@ nav:
       - Ações Bônus: mecanicas/acoes-bonus.md
       - Ataques por Turno: mecanicas/ataques-por-turno.md
       - Orbe Radiante e Reverberação: mecanicas/orbe-radiante-reverberacao.md
+      - Ações extras (várias magias/turno): mecanicas/acoes-extras.md
   - Atos:
       - atos/index.md
       - Ato 1: atos/ato-1.md

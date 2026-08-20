@@ -19,7 +19,7 @@ Mapa do que ainda falta escrever/detalhar. `[x]` = pronto, `[ ]` = pendente,
 
 ## Builds
 - [x] Dupla Lâmina Flamejante (Paladino/Guerreiro/Ladino) — completa
-- [~] Outras builds — feito: Clérigo do Life (Orbe Radiante). Faltam: Arqueiro, Nuker Feiticeiro, Tanque Bárbaro, Padlock (Wyll)
+- [~] Outras builds — feito: Clérigo do Life (Orbe Radiante). Faltam: Arqueiro, Tanque Bárbaro, Padlock (Wyll). Feito também: Feiticeiro das Tempestades (spammer de scroll)
 - [ ] Página-modelo (template) de build para padronizar
 
 ## Classes
