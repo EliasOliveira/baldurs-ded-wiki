@@ -136,3 +136,35 @@ Troque os dois últimos níveis para **Paladino 6 / Guerreiro 2 / Ladino (Ladrã
 
 Mantém os seis ataques. Escolha esse se você joga solo / na frente e quer sobrevivência em vez
 do burst máximo do Mestre de Batalha.
+
+---
+
+## Combos da party que ampliam seu dano de fogo
+
+Seu dano é **fogo** (6d6 por golpe). Isso muda quais combos ajudam — e quais **atrapalham**.
+
+### 🗡️ Nº1: Paralisar → crítico automático
+Ataque em melee contra alvo **Paralisado** é **crítico automático**. Crítico **dobra os
+dados**: cada golpe vira **12d6 de fogo** e a **Punição também dobra**.
+
+1. O **[Feiticeiro](feiticeiro-tempestades-scroll-spam.md)** lança scroll de **Imobilizar
+   Monstro/Pessoa (Hold Monster/Person)** → alvo paralisado.
+2. Você ataca → **todos os 6–8 ataques criticam** → fogo dobrado em cada um.
+
+O maior multiplicador do seu dano. Ver [Crítico](../mecanicas/critico.md).
+
+### 🎯 Vantagem (caça a crítico)
+- **Faerie Fire** (scroll) → vantagem de todos contra o alvo.
+- **Prone** (Graxa / Tempestade de Granizo) → vantagem em melee.
+- **Bless** (Clérigo) → +1d4 no acerto → mais dos 8 ataques entram.
+- Seu próprio **Voto de Inimizade** já dá vantagem.
+
+### ⛔ Regras de ouro (não anti-combar você)
+!!! warning "NÃO molhe o seu alvo"
+    **Molhado = resistência a Fogo** (corta seu dano pela metade). Se o Feiticeiro vai spammar
+    Relâmpago no Molhado, que seja em **outro alvo** — não no que você está batendo.
+!!! danger "Imunidade a fogo (Ato 2–3)"
+    Diabos, cambions e elementais costumam **resistir/ser imunes a fogo**. Contra eles, dependa
+    da **Punição Divina (radiante)** e dos **críticos** — guarde os slots de Punição pra essas lutas.
+
+Ver [Combos de scroll](../itens/combos-de-scroll.md).
