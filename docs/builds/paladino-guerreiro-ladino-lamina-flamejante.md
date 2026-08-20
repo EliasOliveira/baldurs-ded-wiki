@@ -199,3 +199,15 @@ uma **peça com resistência a fogo** no Ato 3 para virar permanente. Aí o comb
 **Graxa + Fogo** vira só vantagem — você fica na fogueira sem se importar.
 
 Ver [Poções e Elixires](../itens/pocoes-e-elixires.md) e [Combos de scroll](../itens/combos-de-scroll.md).
+
+### Onde conseguir no Ato 3 (armadura pesada)
+Seu Paladino usa **armadura pesada** — então **robes de resistência não servem** (derrubam a CA).
+
+| Opção (PT-BR / Inglês) | O que dá | Onde |
+|---|---|---|
+| **Scrolls de Proteção contra Energia: Fogo (Protection from Energy)** | Resistência a fogo temporária, sem mexer na armadura/elixir | **Sorcerous Sundries** (Cidade Baixa), **logo no começo do Ato 3** — compre vários |
+| **Armadura Helldusk (Helldusk Armour)** | **Resistência a fogo + não pode ser Queimado**, CA 21, redução de dano 3, Voo | **House of Hope (Raphael)** — meio do Ato 3. Objetivo permanente |
+| **Manto da Mãe das Ondas (Wavemother's Robe)** | Resistência a **fogo e frio** | Sorcerous Sundries — **é robe**: melhor no Feiticeiro/Clérigo, não no Paladino |
+
+**Prática:** começo do Ato 3 → **scrolls de Proteção contra Energia (Fogo)**; meta → **Helldusk
+Armour** (resistência a fogo permanente em armadura pesada). Ver [Fontes](../fontes.md).
