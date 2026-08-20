@@ -7,11 +7,16 @@ de mecânicas, classes, itens e **builds** que a gente vai montando enquanto jog
 
 - **[Builds](builds/index.md)** — construções prontas, com ordem de subida de nível e math de dano.
 - **[Classes](classes/index.md)** — as 12 classes e o que cada uma destrava.
-- **[Subclasses](subclasses/index.md)** — as subclasses que usamos nas builds.
+- **[Subclasses](subclasses/index.md)** — as **46** subclasses do jogo, por classe.
+- **[Raças](racas/index.md)** — raças e sub-raças jogáveis.
+- **[Antecedentes](antecedentes.md)** — backgrounds e perícias.
+- **[Companheiros](companheiros/index.md)** — os personagens recrutáveis.
+- **[Condições](condicoes.md)** — status de combate e combos elementais.
 - **[Talentos](talentos/index.md)** — talentos (feats) relevantes.
 - **[Itens](itens/index.md)** — armas, armaduras e consumíveis notáveis (nome PT-BR + inglês).
 - **[Mecânicas](mecanicas/index.md)** — como funcionam Punição Divina, crítico, concentração, ataques por turno.
 - **[Atos](atos/index.md)** — guia rápido por ato.
+- **[Fontes e licença](fontes.md)** — créditos e licença do conteúdo.
 
 !!! note "Idioma"
     Tudo aqui é em **português**. Nomes de itens/magias aparecem traduzidos com o

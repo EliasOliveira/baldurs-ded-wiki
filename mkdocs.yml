@@ -71,6 +71,12 @@ nav:
       - Juramento de Vingança: subclasses/juramento-de-vinganca.md
       - Ladrão (Thief): subclasses/ladrao.md
       - Mestre de Batalha: subclasses/mestre-de-batalha.md
+  - Raças:
+      - racas/index.md
+  - Antecedentes: antecedentes.md
+  - Companheiros:
+      - companheiros/index.md
+  - Condições: condicoes.md
   - Talentos:
       - talentos/index.md
       - Atacante Selvagem: talentos/atacante-selvagem.md
@@ -91,3 +97,4 @@ nav:
       - Ato 1: atos/ato-1.md
       - Ato 2: atos/ato-2.md
       - Ato 3: atos/ato-3.md
+  - Fontes e licença: fontes.md
