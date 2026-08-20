@@ -168,3 +168,34 @@ O maior multiplicador do seu dano. Ver [Crítico](../mecanicas/critico.md).
     da **Punição Divina (radiante)** e dos **críticos** — guarde os slots de Punição pra essas lutas.
 
 Ver [Combos de scroll](../itens/combos-de-scroll.md).
+
+---
+
+## Sobrevivência: resistência a fogo (importante)
+
+Você é **melee** e seu dano é **fogo**, então frequentemente vai estar **em cima de superfícies
+de fogo** — inclusive as que **você mesmo acende**: se o seu golpe de fogo incendeia a
+**graxa/óleo** embaixo de você, vira uma superfície de fogo e **você toma dano** dela por turno.
+
+!!! note "Empunhar as Lâminas não te queima"
+    O dano vem das **superfícies de fogo** (chão em chamas), não de segurar as Flame Blades. E
+    resistência/imunidade valem pra **quem recebe** o dano — deixar você resistente a fogo **não
+    reduz o dano que você causa** ao inimigo.
+
+### Como conseguir (sem quebrar a build)
+!!! warning "Não use ELIXIR de resistência a fogo"
+    Você precisa do **Elixir de Força de Gigante** e **só cabe um elixir**. Um elixir de
+    resistência a fogo conflitaria. Use os métodos abaixo:
+
+| Método | Como | Observação |
+|---|---|---|
+| **Proteção contra Energia: Fogo** | Magia nível 3 / **scroll** em você | Resistência a fogo; não usa o slot de elixir |
+| **Equipamento com resistência a fogo** | Armadura/anel/capa (Ato 3) | **Ideal:** permanente, sem elixir e sem concentração |
+| **Raça Tiefling** | Só na criação | Resistência inata e grátis; Withers não troca raça |
+| **Molhar você mesmo** | Criar Água em você | Dá resistência a fogo e **não reduz seu dano**; mas te deixa vulnerável a Relâmpago/Frio |
+
+**Recomendação:** **scroll de Proteção contra Energia (Fogo)** antes das lutas com fogo, e caçar
+uma **peça com resistência a fogo** no Ato 3 para virar permanente. Aí o combo
+**Graxa + Fogo** vira só vantagem — você fica na fogueira sem se importar.
+
+Ver [Poções e Elixires](../itens/pocoes-e-elixires.md) e [Combos de scroll](../itens/combos-de-scroll.md).
