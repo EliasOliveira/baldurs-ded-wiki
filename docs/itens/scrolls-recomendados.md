@@ -52,3 +52,5 @@ Ver [Condições](../condicoes.md). Combina com o Coração da Tempestade do seu
 
 !!! info "Confira no jogo"
     Disponibilidade e níveis podem variar entre patches. Ver [Fontes](../fontes.md).
+
+Ver também: **[Combos de scroll](combos-de-scroll.md)** — como encadear pergaminhos.
