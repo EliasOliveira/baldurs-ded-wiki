@@ -14,3 +14,6 @@ firebase-debug.log
 
 # Local env (do not commit real values)
 .env
+
+# JetBrains IDE
+.idea/
