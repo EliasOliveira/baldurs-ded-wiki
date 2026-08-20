@@ -13,6 +13,14 @@ docker compose up
 Abra <http://localhost:8000> (recarrega sozinho ao editar os `.md`).
 Detalhes em [`docker/README.md`](docker/README.md).
 
+## Deploy
+
+Deploy no **Firebase Hosting** documentado em [`DEPLOY.md`](DEPLOY.md):
+
+```bash
+firebase deploy --only hosting
+```
+
 ## Estrutura
 
 ```

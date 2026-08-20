@@ -1,0 +1,15 @@
+{
+  "hosting": {
+    "public": "site",
+    "predeploy": [
+      "docker compose -f docker/docker-compose.yml run --rm build"
+    ],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": true
+  }
+}

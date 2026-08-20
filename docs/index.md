@@ -17,6 +17,7 @@ de mecânicas, classes, itens e **builds** que a gente vai montando enquanto jog
 - **[Mecânicas](mecanicas/index.md)** — como funcionam Punição Divina, crítico, concentração, ataques por turno.
 - **[Atos](atos/index.md)** — guia rápido por ato.
 - **[Fontes e licença](fontes.md)** — créditos e licença do conteúdo.
+- **[Pendências](pendencias.md)** — roadmap do que ainda falta escrever.
 
 !!! note "Idioma"
     Tudo aqui é em **português**. Nomes de itens/magias aparecem traduzidos com o
