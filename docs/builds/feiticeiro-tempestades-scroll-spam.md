@@ -21,6 +21,26 @@ Constituição** (segura concentração de Haste).
   **War Caster** ou **Resiliente (CON)** (blinda a concentração do Haste).
 - **Atributo:** **Carisma** alto (suas magias e DCs).
 
+## Magias conhecidas recomendadas
+O Feiticeiro **escolhe** um número limitado de magias conhecidas — priorize o que exige ser
+*sua* magia (metamagia não funciona em scroll):
+
+| Prioridade | Magia | Por quê |
+|---|---|---|
+| **Alta** | **Haste (Acelerar)** | Está na lista de Feiticeiro; precisa ser **conhecida** para **Twin Haste** (você + aliado). Metamagia não funciona em scroll |
+| Alta | Magia de relâmpago/trovão (ex.: Lightning Bolt) | Ativa o **Coração da Tempestade** do Storm; combina com **Molhado** |
+| Média | Uma magia de alvo único forte | Alvo do **Twin** ou do **Quicken** |
+
+O resto do arsenal vem dos **scrolls**: **Fireball, Lightning Bolt, Misty Step (bônus),
+Healing Word (bônus)**, etc. — assim você economiza suas magias conhecidas para o que só
+funciona sendo *sua* (Haste + metamagia).
+
+!!! tip "Haste: conhecida vs. scroll"
+    - **Lançar Haste normal:** pode ser da sua lista conhecida **ou** de scroll.
+    - **Twin Haste** (nos dois de uma vez): **só** se o Haste for **magia conhecida** sua.
+    Como você tem scrolls de sobra, **conheça o Haste** para Twinar em você + o Paladino e use os
+    **scrolls de Haste** como backup para outros membros.
+
 !!! note "Scrolls no BG3"
     Quase todo mundo lança a maioria dos scrolls, e o BG3 **não** trava sua Ação num truque por
     ter usado uma magia de bônus. O DC de dano de muitos scrolls é **fixo pelo pergaminho** (não
