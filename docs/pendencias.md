@@ -51,8 +51,8 @@ Mapa do que ainda falta escrever/detalhar. `[x]` = pronto, `[ ]` = pendente,
     - [ ] Armaduras (leve/média/pesada) e escudos
     - [ ] Roupas e vestes de conjurador
     - [ ] Acessórios (anéis, amuletos, luvas, botas, capacetes, capas, cintos)
-    - [ ] Consumíveis (poções, elixires, comida, venenos, granadas)
-    - [ ] Pergaminhos (scrolls) e itens de utilidade
+    - [~] Consumíveis — feito: poções/elixires OP e scrolls recomendados. Faltam: comida, venenos, granadas
+    - [~] Pergaminhos (scrolls) — lista de recomendados pronta; falta catálogo completo
     - [ ] Itens lendários e conjuntos (sets)
 
 ## Magias (Spells)

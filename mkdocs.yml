@@ -87,6 +87,8 @@ nav:
       - itens/index.md
       - Lâmina Flamejante: itens/lamina-flamejante.md
       - Elixires de Força: itens/elixires-de-forca.md
+      - Poções e Elixires: itens/pocoes-e-elixires.md
+      - Scrolls recomendados: itens/scrolls-recomendados.md
   - Mecânicas:
       - mecanicas/index.md
       - Punição Divina (Divine Smite): mecanicas/punicao-divina.md
