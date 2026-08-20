@@ -1,0 +1,93 @@
+# MkDocs Material configuration for the Baldur's Gate 3 / D&D wiki.
+site_name: Baldur's DED Wiki
+site_description: Wiki de estudo de Baldur's Gate 3 e D&D 5e (SRD) — em português.
+docs_dir: docs
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.emoji
+
+plugins:
+  - search:
+      lang: pt
+
+nav:
+  - Início: index.md
+  - Builds:
+      - builds/index.md
+      - Dupla Lâmina Flamejante (Paladino/Guerreiro/Ladino): builds/paladino-guerreiro-ladino-lamina-flamejante.md
+  - Classes:
+      - classes/index.md
+      - Paladino: classes/paladino.md
+      - Guerreiro: classes/guerreiro.md
+      - Ladino: classes/ladino.md
+      - Bárbaro: classes/barbaro.md
+      - Bardo: classes/bardo.md
+      - Bruxo: classes/bruxo.md
+      - Clérigo: classes/clerigo.md
+      - Druida: classes/druida.md
+      - Feiticeiro: classes/feiticeiro.md
+      - Mago: classes/mago.md
+      - Monge: classes/monge.md
+      - Patrulheiro: classes/patrulheiro.md
+  - Subclasses:
+      - subclasses/index.md
+      - Juramento de Vingança: subclasses/juramento-de-vinganca.md
+      - Ladrão (Thief): subclasses/ladrao.md
+      - Mestre de Batalha: subclasses/mestre-de-batalha.md
+  - Talentos:
+      - talentos/index.md
+      - Atacante Selvagem: talentos/atacante-selvagem.md
+      - Alerta: talentos/alerta.md
+  - Itens:
+      - itens/index.md
+      - Lâmina Flamejante: itens/lamina-flamejante.md
+      - Elixires de Força: itens/elixires-de-forca.md
+  - Mecânicas:
+      - mecanicas/index.md
+      - Punição Divina (Divine Smite): mecanicas/punicao-divina.md
+      - Crítico: mecanicas/critico.md
+      - Concentração: mecanicas/concentracao.md
+      - Ações Bônus: mecanicas/acoes-bonus.md
+      - Ataques por Turno: mecanicas/ataques-por-turno.md
+  - Atos:
+      - atos/index.md
+      - Ato 1: atos/ato-1.md
+      - Ato 2: atos/ato-2.md
+      - Ato 3: atos/ato-3.md

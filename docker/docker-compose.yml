@@ -1,0 +1,23 @@
+# Brings up the wiki locally. Run from this folder:
+#   docker compose up        -> live dev server at http://localhost:8000
+#   docker compose run --rm build   -> generate the static site into ../site
+services:
+  wiki:
+    image: squidfunk/mkdocs-material:9
+    container_name: baldurs-ded-wiki
+    command: serve --dev-addr 0.0.0.0:8000
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount the repo root (where mkdocs.yml lives) as the working dir.
+      - ../:/docs
+    restart: unless-stopped
+
+  # One-shot service to export a static build (HTML) into ../site.
+  build:
+    image: squidfunk/mkdocs-material:9
+    command: build --clean
+    volumes:
+      - ../:/docs
+    profiles:
+      - tools
